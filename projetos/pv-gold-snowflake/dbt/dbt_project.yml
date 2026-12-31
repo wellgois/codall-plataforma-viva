@@ -1,0 +1,12 @@
+name: pv_gold_snowflake
+version: "1.0.0"
+config-version: 2
+profile: pv_gold_snowflake
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+models:
+  pv_gold_snowflake:
+    +materialized: table
+    +schema: GOLD

@@ -1,0 +1,31 @@
+version: 2
+
+sources:
+  - name: pv_stage
+    database: "{{ env_var('SNOWFLAKE_DATABASE', 'PLATAFORMA_VIVA') }}"
+    schema: STAGE
+    tables:
+      - name: stage_gold_operacao_diaria
+        columns:
+          - name: dt
+            tests: [not_null]
+          - name: projeto
+            tests: [not_null]
+          - name: origem
+            tests: [not_null]
+          - name: eventos
+            tests: [not_null]
+      - name: stage_gold_radar_demanda
+        columns:
+          - name: dt
+            tests: [not_null]
+          - name: tecnologia
+            tests: [not_null]
+          - name: vagas
+            tests: [not_null]
+          - name: vagas_com_tec
+            tests: [not_null]
+          - name: pct_vagas
+            tests: [not_null]
+          - name: pct_media_7d
+            tests: [not_null]

@@ -1,0 +1,18 @@
+[PASS] existe: dbt/dbt_project.yml
+[PASS] existe: dbt/profiles/profiles.yml
+[PASS] existe: dbt/models/snowflake/sources.yml
+[PASS] existe: dbt/models/snowflake/gold_operacao_diaria.sql
+[PASS] existe: dbt/models/snowflake/gold_radar_demanda.sql
+[PASS] existe: dbt/tests/aceite_snowflake.sql
+[PASS] existe: scripts/carga_gold_snowflake.py
+[PASS] existe: airflow/dags/plataforma_viva_snowflake.py
+[PASS] existe: README.md
+[PASS] py_compile: scripts/carga_gold_snowflake.py
+[PASS] py_compile: airflow/dags/plataforma_viva_snowflake.py
+[PASS] yaml ok: dbt/dbt_project.yml
+[PASS] yaml ok: dbt/profiles/profiles.yml
+[PASS] yaml ok: dbt/models/snowflake/sources.yml
+[PASS] yaml ok: dbt/models/snowflake/schema.yml
+[INFO] sem credenciais Snowflake no ambiente — pulando dbt run/test real
+
+==== RESUMO: FAIL=0 ====

@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: gold_operacao_diaria
+    description: "Gold operacao diaria (Snowflake). Espelha models/gold/gold_operacao_diaria.sql."
+    columns:
+      - name: dt
+        tests: [not_null]
+      - name: projeto
+        tests: [not_null]
+      - name: origem
+        tests: [not_null]
+      - name: eventos
+        tests: [not_null]
+  - name: gold_radar_demanda
+    description: "Gold radar demanda (Snowflake). Espelha models/gold/gold_radar_demanda.sql."
+    columns:
+      - name: dt
+        tests: [not_null]
+      - name: tecnologia
+        tests: [not_null]
+      - name: vagas
+        tests: [not_null]
+      - name: vagas_com_tec
+        tests: [not_null]
+      - name: pct_vagas
+        tests: [not_null]
+      - name: pct_media_7d
+        tests: [not_null]
